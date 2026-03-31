@@ -1,0 +1,24 @@
+{
+  "files": {
+    "main.css": "/ecommerceapp-31march26/static/css/main.6edcbc6b.css",
+    "main.js": "/ecommerceapp-31march26/static/js/main.de0ff5d8.js",
+    "static/media/phone.jpg": "/ecommerceapp-31march26/static/media/phone.146f75f8b8f3cc22390a.jpg",
+    "static/media/watch.jpg": "/ecommerceapp-31march26/static/media/watch.d1b464be39486589e72b.jpg",
+    "static/media/speaker.jpg": "/ecommerceapp-31march26/static/media/speaker.e483938c995d7e18d4ee.jpg",
+    "static/media/laptop.jpg": "/ecommerceapp-31march26/static/media/laptop.c85646e02ead44528b74.jpg",
+    "static/media/keyboard.jpg": "/ecommerceapp-31march26/static/media/keyboard.bbb8de79e0dfb6e54069.jpg",
+    "static/media/perfume.jpg": "/ecommerceapp-31march26/static/media/perfume.0aaa7c317ba4f9c85d44.jpg",
+    "static/media/sunglasses.jpg": "/ecommerceapp-31march26/static/media/sunglasses.4fe1c754b07c7001b072.jpg",
+    "static/media/tshirt.jpg": "/ecommerceapp-31march26/static/media/tshirt.8e58fb4dd81bf6f42124.jpg",
+    "static/media/mouse.jpg": "/ecommerceapp-31march26/static/media/mouse.4cd6920e328cd76c69ad.jpg",
+    "static/media/bag.jpg": "/ecommerceapp-31march26/static/media/bag.7897efa1321d083cbfc5.jpg",
+    "static/media/shoes.jpg": "/ecommerceapp-31march26/static/media/shoes.12930b26de3d458f326e.jpg",
+    "index.html": "/ecommerceapp-31march26/index.html",
+    "main.6edcbc6b.css.map": "/ecommerceapp-31march26/static/css/main.6edcbc6b.css.map",
+    "main.de0ff5d8.js.map": "/ecommerceapp-31march26/static/js/main.de0ff5d8.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6edcbc6b.css",
+    "static/js/main.de0ff5d8.js"
+  ]
+}
